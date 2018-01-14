@@ -51,3 +51,5 @@ These are the very basic features of this plugin, check out each class's documen
 **[utils\PropertyUtils]**
 
 **[provider\PDMProvider]**
+
+**[Configuration]**
