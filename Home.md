@@ -27,6 +27,7 @@ $pdm_player->setProperties(\Thouv\PDM\PDMPropertyFactory::makeProperties(["last 
 ```
 ##
 *[PDMPlayer documentation]*
+
 *[PDMPropertyFactory documentation]*
 ___
 ## Fetching properties
