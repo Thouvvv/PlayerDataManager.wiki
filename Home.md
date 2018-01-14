@@ -49,3 +49,5 @@ These are the very basic features of this plugin, check out each class's documen
 **[PDMPropertyFactory]**
 
 **[utils\PropertyUtils]**
+
+**[provider\PDMProvider]**
