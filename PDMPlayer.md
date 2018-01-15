@@ -4,9 +4,9 @@ ___
 ```php
 public function __construct(string $name, bool $sync)
 ```
-#### `$name` *`string`*
+##### `$name` *`string`*
 This is the name of the player and is used to identify the instance.
-#### `$sync` *`bool`*
+##### `$sync` *`bool`*
 This determines whether or not the player (and by extension its properties) will be stored in the provider. If `enable-sync` is falsy in the [`configuration`], this will be forcefully set to `false`. If no value is provided, this will default to the value of `enable-sync` in the [`configuration`] (`true` if such value is truthy, `false` if it is falsy).
 ___
 ### `PDMPlayer::getName()`
