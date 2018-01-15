@@ -17,7 +17,7 @@ This determines whether or not the player and its properties will be stored afte
 ##### `$reset_if_exists` *`bool`*
 This determines whether attempting to register an existing player will reset said player. By default, doing so will only raise a warning and will not affect any player. However, setting this to `true` will re-register the player and therefore reset all its properties, even in the provider.
 ##
-This will **return** the newly-created instance of `PDMPlayer` on success, or `false` if the player was already registered and `$reset_if_exists` is set to `false`.
+This will **return** the newly-created instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer) on success, or `false` if the player was already registered and `$reset_if_exists` is set to `false`.
 ___
 ### `PlayerDataManager::unregisterPlayer()`
 ```php
@@ -33,6 +33,6 @@ ___
 public function getPlayer(string $player_name)
 ```
 ##### `$player_name` *`string`*
-This is the name of the player whose respective instance of [`PDMPlayer`] will be returned.
+This is the name of the player whose respective instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer) will be returned.
 ##
-This will **return** the wanted instance of `PDMPlayer`, or `false` if the player does not exist.
+This will **return** the wanted instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer), or `false` if the player does not exist.
