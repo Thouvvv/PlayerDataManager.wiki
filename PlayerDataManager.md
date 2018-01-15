@@ -33,6 +33,6 @@ ___
 public function getPlayer(string $player_name)
 ```
 ##### `$player_name` *`string`*
-This is the name of the player whose respective instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer) will be returned.
+This is the name of the player that will be returned.
 ##
-This will **return** the wanted instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer), or `false` if the player does not exist.
+This will **return** the instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer) with name `$player_name`, or `false` if the player does not exist.
