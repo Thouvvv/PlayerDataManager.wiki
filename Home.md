@@ -1,5 +1,5 @@
 # PlayerDataManager
-**PlayerDataManager** is a [PocketMine](https://github.com/pmmp/PocketMine-MP) plugin that allows developers to store data in a central place throughout a server. This data comes in the form of properties ([`PDMProperty`]) that are assigned to players ([`PDMPlayer`]). Our flexible API lets any plugin access or set any player's properties.
+**PlayerDataManager** is a [PocketMine](https://github.com/pmmp/PocketMine-MP) plugin that allows developers to store data in a central place throughout a server. This data comes in the form of properties ([`PDMProperty`]) that are assigned to players ([`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer)). Our flexible API lets any plugin access or set any player's properties.
 > PDM is an acronym for PlayerDataManager that is used throughout the API and this documentation
 ___
 ## Getting started
@@ -26,7 +26,7 @@ $pdm_player->setProperties([\Thouv\PDM\PDMPropertyFactory::makeProperty("propert
 $pdm_player->setProperties(\Thouv\PDM\PDMPropertyFactory::makeProperties(["last join" => time(), "money" => 810000000]));
 ```
 ##
-*[PDMPlayer documentation]*
+*[PDMPlayer documentation](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer)*
 
 *[PDMPropertyFactory documentation]*
 ___
@@ -42,7 +42,7 @@ These are the very basic features of this plugin, check out each class's documen
 ##
 **[PlayerDataManager](https://github.com/Thouvvv/PlayerDataManager/wiki/PlayerDataManager)**
 
-**[PDMPlayer]**
+**[PDMPlayer](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer)**
 
 **[PDMProperty]**
 
