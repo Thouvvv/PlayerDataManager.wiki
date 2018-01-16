@@ -8,9 +8,21 @@ public function __construct(string $name, bool $sync)
 This is the name of the player and is used to identify the instance.
 ##### `$sync` *`bool`*
 This determines whether or not the player (and by extension its properties) will be stored in the provider. If `enable-sync` is falsy in the [`configuration`], this will be forcefully set to `false`. If no value is provided, this will default to the value of `enable-sync` in the [`configuration`] (`true` if such value is truthy, `false` if it is falsy).
+##
+*Let `$player` be an instance of `\pocketmine\Player` with property `$username` set to **`AluciaX`**.*
+```php
+$thouv = new PDMPlayer("Thouvvv", true);
+$pdm_player = new PDMPlayer($player->getName(), false);
+```
 ___
 ### `PDMPlayer::getName()`
 This method will **return** the player's name.
+##
+```php
+var_dump($thouv->getName()); // string(5) "Thouvvv"
+$p = PlayerDataManager::getInstance()->getServer()->getPlayer($pdm_player->getName());
+var_dump($p === $player); // bool(true)
+```
 ___
 ### `PDMPlayer::setProperties()`
 ```php
@@ -24,6 +36,15 @@ This determines whether a property will be updated or ignored if it already exis
 This is a hacky parameter that is and should only be used internally (this means that you shouldn't use it!). When set to `true`, it does not synchronize any of the properties with the provider no matter what. The proper way of achieving this is setting the `no_sync` [`flag`] of the property to a truthy value.
 ##
 This method will **return** all of the player's properties.
+##
+```php
+var_dump($thouv->setProperties(PDMPropertyFactory::makeProperties(["old_name" => "ZePigThouv", "nickname" => "Thouv"]))); // array(2) { ["first_name"]=> object(PDMProperty)#2 (3) { ["property_name":protected]=> string(10) "old_name" ["value":protected]=> string(10) "ZePigThouv" ["flags":"PDMProperty":private]=> array(0) { } } ["nickname"]=> object(PDMProperty)#3 (3) { ["property_name":protected]=> string(8) "nickname" ["value":protected]=> string(5) "Thouv" ["flags":"PDMProperty":private]=> array(0) { } } }
+$properties = $pdm_player->setProperties([PDMPropertyFactory::makeProperty("old_name", "AliaAlia"), PDMPropertyFactory::makeProperty("status", "Super Mod")]);
+$property = $properties["status"];
+echo $pdm_player->getName . "'s " . $property->getPropertyName() . " is " . $property->getValue();
+```
+*[PDMPropertyFactory documentation]*
+*[PDMProperty documentation]*
 ___
 ### `PDMPlayer::updateProperties()`
 ```php
