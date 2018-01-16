@@ -79,7 +79,8 @@ var_dump($thouv->setProperties(PDMPropertyFactory::makeProperties(
 
 $thouv->setProperties(
 [PDMPropertyFactory::makeProperty("status", "Admin"),
-PDMPropertyFactory::makeProperty("nickname", "Toova")], false, true);
+PDMPropertyFactory::makeProperty("nickname", "Toova")],
+false, true);
 // "nickname" will be ignored, and "status" will not be synced with the provider
 
 $thouv->updateProperties(PDMPropertyFactory::makeProperties(
