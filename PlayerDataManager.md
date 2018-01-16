@@ -36,3 +36,32 @@ public function getPlayer(string $player_name)
 This is the name of the player that will be returned.
 ##
 This method will **return** the instance of [`PDMPlayer`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer) with name `$player_name`, or `false` if the player does not exist.
+___
+```php
+$pdm = PlayerDataManager::getInstance();
+
+$pdm_player = $pdm->registerPlayer("Thouvvv", true); // this player will be registered to the provider
+var_dump($pdm_player);
+/* object(PDMPlayer)#1 (3) { ["properties":protected]=> array(0) { } 
+["name":protected]=> string(7) "Thouvvv" 
+["sync":"PDMPlayer":private]=> bool(true) } */
+
+$pdm_player = $pdm->registerPlayer("Thouvvv", false); // raises a warning; nothing happens
+var_dump($pdm_player) // bool(false)
+
+$pdm_player = $pdm->registerPlayer("Thouvvv", false, true);
+// previous instance is reset; this player will not be registered to the provider
+var_dump($pdm_player);
+/* object(PDMPlayer)#1 (3) { ["properties":protected]=> array(0) { } 
+["name":protected]=> string(7) "Thouvvv" 
+["sync":"PDMPlayer":private]=> bool(false) } */
+
+$pdm->unregisterPlayer("Thouvvv");
+var_dump($pdm->getPlayer("Thouvvv")); // bool(true)
+
+$pdm->registerPlayer("Thouvvv", true);
+var_dump($pdm->getPlayer("Thouvvv"));
+/* object(PDMPlayer)#1 (3) { ["properties":protected]=> array(0) { } 
+["name":protected]=> string(7) "Thouvvv" 
+["sync":"PDMPlayer":private]=> bool(true) } */
+```
