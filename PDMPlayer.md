@@ -109,9 +109,9 @@ $hidden_properties = $thouv->getProperties(
 ["hidden" =>
 ["whitelist", [true]]]);
 var_dump($hidden_properties);
-// array(1) { ["uuid"]=> object(PDMProperty)#4 (3) { 
+/* array(1) { ["uuid"]=> object(PDMProperty)#4 (3) { 
 ["property_name":protected]=> string(4) "uuid" ["value":protected]=> string(19) "123456789qwertyuiop" 
-["flags":"PDMProperty":private]=> array(1) { ["hidden"]=> bool(true) } } }
+["flags":"PDMProperty":private]=> array(1) { ["hidden"]=> bool(true) } } } */
 ```
 *[PDMPropertyFactory documentation]*
 
