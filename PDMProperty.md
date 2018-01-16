@@ -10,3 +10,6 @@ This is the name of the property and is used to identify the instance.
 This is the value assigned to the property. It contains the "payload."
 ##### `$flags` *`array`*
 These are the flags that can be used to give the property characteristics. They are in the form `[flag_name => flag_value]`.
+___
+### `PDMProperty::getPropertyName()`
+This **returns** the property's name.
