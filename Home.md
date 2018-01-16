@@ -5,7 +5,7 @@ ___
 ## Getting started
 You can get PDM's instance this way:
 ```php
-\Thouv\PDM\PlayerDataManager::getInstance();
+PlayerDataManager::getInstance();
 ```
 ##
 *The rest of the documentation will assume `$pdm` to be the above and `$player` to be an instance of `\pocketmine\Player`.*
@@ -21,9 +21,9 @@ $pdm->registerPlayer($player->getName());
 ___
 ## Setting properties
 ```php
-$pdm_player->setProperties([\Thouv\PDM\PDMPropertyFactory::makeProperty("property name", "property value")]);
+$pdm_player->setProperties([PDMPropertyFactory::makeProperty("property name", "property value")]);
 
-$pdm_player->setProperties(\Thouv\PDM\PDMPropertyFactory::makeProperties(["last join" => time(), "money" => 810000000]));
+$pdm_player->setProperties(PDMPropertyFactory::makeProperties(["last join" => time(), "money" => 810000000]));
 ```
 ##
 *[PDMPlayer documentation](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer)*
