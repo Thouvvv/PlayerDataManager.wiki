@@ -62,7 +62,6 @@ This is the name of the property that will be returned.
 ##
 This method will **return** the instance of [`PDMProperty`] with name `$property_name`.
 ___
-*Let `$player` be an instance of `\pocketmine\Player` with property `$username` set to **`AluciaX`**.*
 ```php
 $thouv = new PDMPlayer("Thouvvv", true);
 // don't do this in practice, you won't be able to access it through PlayerDataManager::getPlayer()
@@ -89,6 +88,31 @@ $thouv->updateProperties(PDMPropertyFactory::makeProperties(
 "approval rating" => 0.84]),
 true);
 // this will update "status" and "nickname", and set "approval rating;" all will be synced with the provider
+
+$properties = [$thouv->getProperty("approval rating"),
+$thouv->getProperty("disapproval rating")];
+foreach($properties as $property) {
+    if(!$property instanceof PDMProperty) {
+        echo "Not a property!\n";
+        var_dump($property);
+        continue;
+    }
+    echo $property->getPropertyName() . " ::: " . $property->getValue();
+}
+// approval rating ::: 0.84
+// Not a property!
+// bool(false)
+
+$uuid = PDMPropertyFactory::makeProperty("uuid", "123456789qwertyuiop", ["hidden" => true]);
+$thouv->setProperty([$uuid], false); // won't be synced!
+$hidden_properties = $thouv->getProperties(
+["hidden" =>
+["whitelist", [true]]]);
+var_dump($hidden_properties);
+// array(1) { ["uuid"]=> object(PDMProperty)#4 (3) { 
+["property_name":protected]=> string(4) "uuid" ["value":protected]=> string(19) "123456789qwertyuiop" 
+["flags":"PDMProperty":private]=> array(1) { ["hidden"]=> bool(true) } } }
 ```
 *[PDMPropertyFactory documentation]*
+
 *[PDMProperty documentation]*
