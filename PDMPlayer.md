@@ -65,16 +65,17 @@ ___
 *Let `$player` be an instance of `\pocketmine\Player` with property `$username` set to **`AluciaX`**.*
 ```php
 $thouv = new PDMPlayer("Thouvvv", true);
-// don't do this in practice, you won't be able to access it through PlayerDataManager::getPlayer() until after a restart! Use PlayerDataManager::registerPlayer() instead
+// don't do this in practice, you won't be able to access it through PlayerDataManager::getPlayer()
+// until after a restart! Use PlayerDataManager::registerPlayer() instead
 
 var_dump($thouv->setProperties(PDMPropertyFactory::makeProperties(
 ["old_name" => "ZePigThouv", "nickname" => "Thouv"]
 ))); 
-// array(2) { ["first_name"]=> object(PDMProperty)#2 (3) { 
+/* array(2) { ["first_name"]=> object(PDMProperty)#2 (3) { 
 ["property_name":protected]=> string(10) "old_name" ["value":protected]=> string(10) "ZePigThouv" 
 ["flags":"PDMProperty":private]=> array(0) { } } ["nickname"]=> object(PDMProperty)#3 (3) { 
 ["property_name":protected]=> string(8) "nickname" ["value":protected]=> string(5) "Thouv" 
-["flags":"PDMProperty":private]=> array(0) { } } }
+["flags":"PDMProperty":private]=> array(0) { } } } */
 
 $thouv->setProperties(
 [PDMPropertyFactory::makeProperty("status", "Admin"),
