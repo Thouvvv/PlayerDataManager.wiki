@@ -13,3 +13,24 @@ These are the flags that can be used to give the property characteristics. They 
 ___
 ### `PDMProperty::getPropertyName()`
 This **returns** the property's name.
+___
+### `PDMProperty::getValue()`
+This **returns** the property's value.
+___
+### `PDMProperty::setFlag()`
+```php
+public function setFlag(string $flag_name, $flag_value)
+```
+##### `$flag_name` *`string`*
+The name of the [`flag`] that will be set.
+##### `$flag_value`
+The value of the [`flag`] that will be set.
+___
+### `PDMProperty::getFlag()`
+```php
+public function getFlag(string $flag_name)
+```
+##### `$flag_name` *`string`*
+The name of the [`flag`] that will be returned.
+##
+This **returns** the specified [`flag`]'s value, or `null` if it doesn't exist.
