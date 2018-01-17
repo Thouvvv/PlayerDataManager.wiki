@@ -17,6 +17,9 @@ ___
 ### `PDMProperty::getValue()`
 This **returns** the property's value.
 ___
+### Flags
+The `flags` property of the `PDMProperty` class is an `array` in the form `flag_name => flag_value`. A flag is simply a key-value pair. Flags can be used to give characteristics to a property. This is especially useful when selecting properties based on their flags using [`PDMPlayer::getProperties()](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMPlayer#pdmplayergetproperties). The only reserved flag is `no_sync`, which is used to bypass a player's `sync` property. When set to `false`, the `no_sync` flag can disable the synchronization of a property despite a player have synchronization turned on. (See [`PDMProperty::toSyncOrNotToSync()`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMProperty#pdmpropertytosyncornottosync)).
+___
 ### `PDMProperty::setFlag()`
 ```php
 public function setFlag(string $flag_name, $flag_value)
@@ -34,3 +37,9 @@ public function getFlag(string $flag_name)
 The name of the [`flag`] that will be returned.
 ##
 This **returns** the specified [`flag`]'s value, or `null` if it doesn't exist.
+___
+### `PDMProperty::toSyncOrNotToSync()`
+This **returns** `true` if a property should be synchronized with the provider, `false` otherwise.
+___
+### `PDMProperty::toArray()`
+This **returns** an array in the form `[property_name => [property_value, "flags" => [flag_name1 => flag_value1, flag_name2 => flag_value2, ...]]]`.
