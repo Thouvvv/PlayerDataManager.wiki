@@ -34,7 +34,7 @@ These are the instances of [`PDMProperty`](https://github.com/Thouvvv/PlayerData
 ##### `$set_if_nonexistent` *`bool`*
 This determines whether a property will be set or ignored when it does not exist. When set to `false` (the default), attempting to update a nonexistent property will raise a warning and ignore the property. When otherwise set to `true`, it will log a notice and set the property ([see `PDMPlayer::setProperties()`](#pdmplayersetproperties)).
 ##### `$hydrofoil` *`bool`*
-This is a hacky parameter that is and should only be used internally (this means that you shouldn't use it!). When set to `true`, it does not synchronize any of the properties with the provider no matter what. The proper way of achieving this is setting the `no_sync` [`flag`] of the property to a truthy value.
+This is a hacky parameter that is and should only be used internally (this means that you shouldn't use it!). When set to `true`, it does not synchronize any of the properties with the provider no matter what. The proper way of achieving this is setting the `no_sync` [`flag`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMProperty#flags) of the property to a truthy value.
 ##
 This method will **return** all of the player's properties.
 ___
