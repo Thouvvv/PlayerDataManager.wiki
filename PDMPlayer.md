@@ -17,7 +17,7 @@ ___
 public function setProperties(array $properties, bool $update_if_existent = false, bool $hydrofoil = true)
 ```
 ##### `$properties` *`array<PDMProperty>`*
-These are the instances of [`PDMProperty`] that will be set to the player.
+These are the instances of [`PDMProperty`](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMProperty) that will be set to the player.
 ##### `$update_if_existent` *`bool`*
 This determines whether a property will be updated or ignored if it already exists. When set to `false` (the default), attempting to set an existent property will raise a warning and ignore the property. When otherwise set to `true`, it will log a notice and update the property. ([see `PDMPlayer::updateProperties()`](#pdmplayerupdateproperties)).
 ##### `$hydrofoil` *`bool`*
