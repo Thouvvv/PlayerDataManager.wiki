@@ -34,6 +34,7 @@ ___
 ```php
 $property = $pdm_player->getProperty("property name");
 echo $property->getPropertyName() . " ::: " . $property->getValue();
+// property name ::: property value
 ```
 ##
 *[PDMProperty documentation](https://github.com/Thouvvv/PlayerDataManager/wiki/PDMProperty)*
